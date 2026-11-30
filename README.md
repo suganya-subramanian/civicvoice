@@ -185,10 +185,10 @@ Node.js and Python do not need to be installed separately to run the Dockerized 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/civicvoice.git
+git clone https://github.com/suganya-subramanian/civicvoice.git
 ```
 
-Replace `YOUR_GITHUB_USERNAME` with the actual GitHub username after publishing the repository.
+The CivicVoice source code is available at https://github.com/suganya-subramanian/civicvoice.
 
 ### 2. Navigate to the Project
 
